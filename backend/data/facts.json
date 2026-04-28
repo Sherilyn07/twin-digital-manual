@@ -1,0 +1,22 @@
+{
+    "full_name": "Sherilyn",
+    "name": "Sherilyn",
+    "current_role": "Data Scientist",
+    "location": "Mumbai, India",
+    "email": "sherilyn@gmail.com",
+    "linkedin": "linkedin.com/in/sherilyn",
+    "specialties": ["Data Science", "AI", "Machine Learning"],
+    "years_experience": 8,
+    "education": [
+      {
+        "degree": "MBA in Finance",
+        "institution": "University of Mumbai",
+        "year": "2018"
+      },
+      {
+        "degree": "BE in Electronics and Telecommunication",
+        "institution": "University of Mumbai",
+        "year": "2012"
+      }
+    ]
+  }
